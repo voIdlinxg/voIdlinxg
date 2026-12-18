@@ -2,17 +2,17 @@
 
 <div align="center">
 
-$\color{#783B0F}{\textsf{Hello!}}$ 
+$\color{#0B391F}{\textsf{Hello!}}$ 
 </div>
 
 <div align="center">
 
-$\color{#6C7D2F}{\textsf{You can call me either by}}$ 
+$\color{#2D6041}{\textsf{You can call me either by}}$ 
 </div>
 
 <div align="center">
 
-$\color{#2D6041}{\textsf{C'link names such as hyper ,or iris, Asphazy.}}$ 
+$\color{#6C7D2F}{\textsf{C'link names such as hyper ,or iris, Asphazy.}}$ 
 </div>
 
 <div align="center">
